@@ -1,0 +1,1 @@
+[{"id": 1, "name": "Rahul Patil", "age": 45, "weight": 67, "symptoms": ["fever", "headache"], "disease": "Dengue", "treatment": "Paracetamol, Fluids, Rest"}, {"id": 2, "name": "Sneha Desai", "age": 30, "weight": 55, "symptoms": ["cough", "cold"], "disease": "Flu", "treatment": "Rest, Warm fluids"}]
